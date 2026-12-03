@@ -1,0 +1,12 @@
+technology,bandwidth,mimo_layers,expected_dl
+5G NR,100,4,1200.0
+5G NR,100,2,650.0
+5G NR,40,4,480.0
+5G NR,20,2,160.0
+5G NR,400,2,2200.0
+LTE,20,4,300.0
+LTE,20,2,150.0
+LTE,10,2,75.0
+LTE,5,2,35.0
+LTE,15,2,110.0
+NB-IoT,0.2,1,0.25

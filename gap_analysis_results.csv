@@ -1,0 +1,16 @@
+config_id,technology,bandwidth,mimo,band,duplex,expected_dl,avg_measured_dl,pct_expected,run_count,triage_flag
+CFG-NR-05,5G NR,400.0 MHz,2x2,n258,TDD,2200.0,1494.26,67.9,24,Urgent
+CFG-LTE-05,LTE,15.0 MHz,2x2,B1,FDD,110.0,77.87,70.8,20,Urgent
+CFG-IOT-02,NB-IoT,0.2 MHz,1x1,B8,FDD,0.25,0.2,80.0,12,Investigate
+CFG-NR-03,5G NR,40.0 MHz,4x4,n41,TDD,480.0,392.66,81.8,18,Investigate
+CFG-LTE-03,LTE,10.0 MHz,2x2,B20,FDD,75.0,64.21,85.6,16,Investigate
+CFG-LTE-06,LTE,20.0 MHz,2x2,B28,FDD,150.0,127.52,85.0,2,Low Confidence
+CFG-NR-06,5G NR,100.0 MHz,4x4,n77,TDD,1200.0,1100.93,91.7,3,Low Confidence
+CFG-LTE-04,LTE,5.0 MHz,2x2,B8,FDD,35.0,32.0,91.4,14,Healthy
+CFG-NR-02,5G NR,100.0 MHz,2x2,n78,TDD,650.0,594.03,91.4,20,Healthy
+CFG-LTE-01,LTE,20.0 MHz,4x4,B3,FDD,300.0,277.43,92.5,26,Healthy
+CFG-LTE-02,LTE,20.0 MHz,2x2,B7,FDD,150.0,141.5,94.3,30,Healthy
+CFG-NR-01,5G NR,100.0 MHz,4x4,n78,TDD,1200.0,1133.72,94.5,25,Healthy
+CFG-NR-04,5G NR,20.0 MHz,2x2,n71,FDD,160.0,151.48,94.7,22,Healthy
+CFG-IOT-01,NB-IoT,0.2 MHz,1x1,B20,FDD,0.25,0.24,96.0,15,Healthy
+CFG-EXP-99,5G NR,50.0 MHz,4x4,n79,TDD,,269.44,,6,Missing Expected Value
